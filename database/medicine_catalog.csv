@@ -1,0 +1,54 @@
+﻿ID,NHÓM,TÊN_THUỐC,SỐ_LƯỢNG,CÁCH_DÙNG
+khang_sinh_cefuroxim_500_mg_10_vien,KHÁNG SINH,CEFUROXIM 500 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_sinh_cefuroxim_250_mg_10_vien,KHÁNG SINH,CEFUROXIM 250 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_sinh_ciprofloxacin_500_mg_10_vien,KHÁNG SINH,CIPROFLOXACIN 500 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_sinh_clarythromycin_500mg_10_vien,KHÁNG SINH,CLARYTHROMYCIN 500mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_sinh_zaromax_50mg_5_vien,KHÁNG SINH,ZAROMAX 50mg,5 viên,ngày uống 1 viên duy nhất
+khang_sinh_cefimbramo_100_mg_10_goi,KHÁNG SINH,CEFIMBRAMO 100 mg,10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_sinh_cefimbramo_200_mg_10_vien,KHÁNG SINH,CEFIMBRAMO 200 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_sinh_cefixim_50_mg_10_goi,KHÁNG SINH,CEFIXIM 50 mg,10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_sinh_hafixim_50_mg_10_goi,KHÁNG SINH,HAFIXIM 50 mg,10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_sinh_rovas_3_mui_10_vien,KHÁNG SINH,ROVAS 3 MUI,10 viên,"sáng uống 1 viên, chiều uống 1 viên"
+khang_sinh_rovas_1_5_mui_10_vien,KHÁNG SINH,"ROVAS 1,5 MUI",10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_sinh_rovas_0_750_mui_10_goi,KHÁNG SINH,"ROVAS 0, 750 MUI",10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_sinh_vidlox_100mg_10_goi,KHÁNG SINH,VIDLOX 100mg,10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_sinh_augxicine_250_mg_10_goi,KHÁNG SINH,AUGXICINE 250 mg,10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_sinh_hagimox_250_mg_10_goi,KHÁNG SINH,HAGIMOX 250 mg,10 gói,"sáng uống 1 gói , chiều uống 1 gói"
+khang_viem_katrypsin_21micro_20_vien,KHÁNG VIÊM,KATRYPSIN 21micro,20 viên,"sáng 2 viên , chiều 2 viên"
+khang_viem_katrypsin_21micro_10_vien,KHÁNG VIÊM,KATRYPSIN 21micro,10 viên,"sáng 1 viên , chiều 1 viên"
+khang_viem_prednisolone_5mg_20_vien,KHÁNG VIÊM,PREDNISOLONE 5mg,20 viên,"sáng 2 viên , trưa 2 viên sau ăn"
+khang_viem_prednisolon_5_mg_15_vien,KHÁNG VIÊM,PREDNISOLON 5 mg,15 viên,"sáng 2 viên , chiều 1viên sau ăn"
+khang_viem_prednisolon_5_mg_10_vien,KHÁNG VIÊM,PREDNISOLON 5 mg,10 viên,"sáng 1viên , chiều 1 viên sau ăn"
+khang_viem_diclofenat_50_mg_10_vien,KHÁNG VIÊM,DICLOFENAT 50 mg,10 viên,ngày uống 3 viên chia 3 sau ăn no
+khang_histamin_fexofenadin_60_mg_10_vien,KHÁNG HÍSTAMIN,FEXOFENADIN 60 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_histamin_enterfast_60_mg_10_vien,KHÁNG HÍSTAMIN,ENTERFAST 60 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_histamin_clopheniramin_4mg_10_vien,KHÁNG HÍSTAMIN,CLOPHENIRAMIN 4mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+khang_histamin_clopheniramin_4mg_10_vien_2,KHÁNG HÍSTAMIN,CLOPHENIRAMIN 4mg,10 viên,"sáng uống 2/3 viên , chiều uống 2/3 viên"
+khang_histamin_clopheniramin_4mg_5_vien,KHÁNG HÍSTAMIN,CLOPHENIRAMIN 4mg,5 viên,"sáng uống 1/2 viên , chiều uống 1/2viên"
+khang_histamin_thelizin_5_mg_5_vien,KHÁNG HÍSTAMIN,THELIZIN 5 mg,5 viên,sáng uống ½ viên . chiều uống ½ viên
+khang_histamin_dd_dypharin_0_5mg_ml_1_lo,KHÁNG HÍSTAMIN,"Dd Dypharin 0,5mg/ml",1 lọ,"ngày uống 1 lần 2,5 ml"
+ha_sot_hapacol_650_mg_10_vien,HẠ SỐT,HAPACOL 650 mg,10 viên,"sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên | Sốt uống 1 viên 4 đến 6 giờ uống 1 lần"
+ha_sot_hapacol_500_mg_10_vien,HẠ SỐT,HAPACOL 500 mg,10 viên,"sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên"
+ha_sot_hapacol_325_mg_10_vien,HẠ SỐT,HAPACOL 325 mg,10 viên,"sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên"
+ha_sot_hapacol_250_mg_6_goi,HẠ SỐT,HAPACOL 250 mg,6 gói,sốt uống 1 gói 4 đến 6 giờ uống 1 lần
+ha_sot_hapacol_150_mg_10_goi,HẠ SỐT,HAPACOL 150 mg,10 gói,sốt uống 1 gói 4 đến 6 giờ uống 1 lần
+giam_ho_hen_terpinbenzoat_100_mg_15_vien,"GIẢM HO ,HEN",TERPINBENZOAT 100 mg,15 viên,"sáng uống 1 viên , trưa 1 viên , chiều uống 1 viên"
+giam_ho_hen_salbutamol_2_mg_15_vien,"GIẢM HO ,HEN",SALBUTAMOL 2 mg,15 viên,"sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên"
+giam_ho_hen_salbutamol_2_mg_10_vien,"GIẢM HO ,HEN",SALBUTAMOL 2 mg,10 viên,"sáng uống 1 viên , chiều uống 1 viên"
+giam_ho_hen_salbutamol_2_mg_10_vien_2,"GIẢM HO ,HEN",SALBUTAMOL 2 mg,10 viên,"sáng uống 2/3 viên , chiều uống 2/3 viên"
+giam_ho_hen_salbutamol_2_mg_5_vien,"GIẢM HO ,HEN",SALBUTAMOL 2 mg,5 viên,"sáng uống 1/2 viên , chiều uống 1/2viên"
+nho_tai_boi_mieng_dd_mepoly_1_lo,"NHỎ TAI, BÔI MIỆNG",Dd MEPOLY,1 lọ,"nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+nho_tai_boi_mieng_dd_poemanew_1_lo,"NHỎ TAI, BÔI MIỆNG",Dd POEMAnew,1 lọ,
+nho_tai_boi_mieng_dd_nemicollyre_1_lo,"NHỎ TAI, BÔI MIỆNG",Dd Nemicollyre,1 lọ,"nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+nho_tai_boi_mieng_dd_ciprofloxa_cin_3pct_1_lo,"NHỎ TAI, BÔI MIỆNG",Dd CIPROFLOXA CIN 3%,1 Lọ,"nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+nho_tai_boi_mieng_dd_fosmitic_1_lo,"NHỎ TAI, BÔI MIỆNG",Dd FOSMITIC,1 lọ,"nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+nho_tai_boi_mieng_dd_candid_1_lo,"NHỎ TAI, BÔI MIỆNG",Dd CANDID,1 lọ,"nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+nho_tai_boi_mieng_gel_novoteeth_1yp,"NHỎ TAI, BÔI MIỆNG",Gel Novoteeth,1yp,bôi vào vùng tổn thương ngày 3 lần
+nho_tai_boi_mieng_gel_srinron_1_typ,"NHỎ TAI, BÔI MIỆNG",Gel SRINRON,1 typ,bôi vào vùng bệnh ngày 3 lần
+khac_vipicetam_800mg_10_vien,KHÁC,Vipicetam 800mg,10 viên,"sáng uống 1 viên ,chiều uống 1 viên"
+khac_mahead_500_mg_10_vien,KHÁC,MAHEAD 500 mg,10 viên,"sáng uống 1 viên ,chiều uống 1 viên"
+khac_vtm_3_b_10_vien,KHÁC,VTM 3 B,10 viên,"sáng uống 1 viên ,chiều uống 1 viên"
+khac_caldihasan_10_vien,KHÁC,Caldihasan,10 viên,"sáng uống 1 viên ,chiều uống 1 viên"
+khac_hamett_nan,KHÁC,Hamett,,
+khac_maibezym_nan,KHÁC,Maibezym,,
+khac_mysobenal_50_mg_nan,KHÁC,MYSOBENAL 50 mg,,"sáng uống 1 viên , trưa 1 viên , chiều 1 viên"

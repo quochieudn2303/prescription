@@ -1,0 +1,373 @@
+[
+  {
+    "id": "khang_sinh_cefuroxim_500_mg_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "CEFUROXIM 500 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_cefuroxim_250_mg_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "CEFUROXIM 250 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_ciprofloxacin_500_mg_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "CIPROFLOXACIN 500 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_clarythromycin_500mg_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "CLARYTHROMYCIN 500mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_zaromax_50mg_5_vien",
+    "group": "KHÁNG SINH",
+    "name": "ZAROMAX 50mg",
+    "quantity_default": "5 viên",
+    "usage_default": "ngày uống 1 viên duy nhất"
+  },
+  {
+    "id": "khang_sinh_cefimbramo_100_mg_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "CEFIMBRAMO 100 mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_sinh_cefimbramo_200_mg_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "CEFIMBRAMO 200 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_cefixim_50_mg_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "CEFIXIM 50 mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_sinh_hafixim_50_mg_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "HAFIXIM 50 mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_sinh_rovas_3_mui_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "ROVAS 3 MUI",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên, chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_rovas_1_5_mui_10_vien",
+    "group": "KHÁNG SINH",
+    "name": "ROVAS 1,5 MUI",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_sinh_rovas_0_750_mui_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "ROVAS 0, 750 MUI",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_sinh_vidlox_100mg_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "VIDLOX 100mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_sinh_augxicine_250_mg_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "AUGXICINE 250 mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_sinh_hagimox_250_mg_10_goi",
+    "group": "KHÁNG SINH",
+    "name": "HAGIMOX 250 mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sáng uống 1 gói , chiều uống 1 gói"
+  },
+  {
+    "id": "khang_viem_katrypsin_21micro_20_vien",
+    "group": "KHÁNG VIÊM",
+    "name": "KATRYPSIN 21micro",
+    "quantity_default": "20 viên",
+    "usage_default": "sáng 2 viên , chiều 2 viên"
+  },
+  {
+    "id": "khang_viem_katrypsin_21micro_10_vien",
+    "group": "KHÁNG VIÊM",
+    "name": "KATRYPSIN 21micro",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng 1 viên , chiều 1 viên"
+  },
+  {
+    "id": "khang_viem_prednisolone_5mg_20_vien",
+    "group": "KHÁNG VIÊM",
+    "name": "PREDNISOLONE 5mg",
+    "quantity_default": "20 viên",
+    "usage_default": "sáng 2 viên , trưa 2 viên sau ăn"
+  },
+  {
+    "id": "khang_viem_prednisolon_5_mg_15_vien",
+    "group": "KHÁNG VIÊM",
+    "name": "PREDNISOLON 5 mg",
+    "quantity_default": "15 viên",
+    "usage_default": "sáng 2 viên , chiều 1viên sau ăn"
+  },
+  {
+    "id": "khang_viem_prednisolon_5_mg_10_vien",
+    "group": "KHÁNG VIÊM",
+    "name": "PREDNISOLON 5 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng 1viên , chiều 1 viên sau ăn"
+  },
+  {
+    "id": "khang_viem_diclofenat_50_mg_10_vien",
+    "group": "KHÁNG VIÊM",
+    "name": "DICLOFENAT 50 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "ngày uống 3 viên chia 3 sau ăn no"
+  },
+  {
+    "id": "khang_histamin_fexofenadin_60_mg_10_vien",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "FEXOFENADIN 60 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_histamin_enterfast_60_mg_10_vien",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "ENTERFAST 60 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_histamin_clopheniramin_4mg_10_vien",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "CLOPHENIRAMIN 4mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "khang_histamin_clopheniramin_4mg_10_vien_2",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "CLOPHENIRAMIN 4mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 2/3 viên , chiều uống 2/3 viên"
+  },
+  {
+    "id": "khang_histamin_clopheniramin_4mg_5_vien",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "CLOPHENIRAMIN 4mg",
+    "quantity_default": "5 viên",
+    "usage_default": "sáng uống 1/2 viên , chiều uống 1/2viên"
+  },
+  {
+    "id": "khang_histamin_thelizin_5_mg_5_vien",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "THELIZIN 5 mg",
+    "quantity_default": "5 viên",
+    "usage_default": "sáng uống ½ viên . chiều uống ½ viên"
+  },
+  {
+    "id": "khang_histamin_dd_dypharin_0_5mg_ml_1_lo",
+    "group": "KHÁNG HÍSTAMIN",
+    "name": "Dd Dypharin 0,5mg/ml",
+    "quantity_default": "1 lọ",
+    "usage_default": "ngày uống 1 lần 2,5 ml"
+  },
+  {
+    "id": "ha_sot_hapacol_650_mg_10_vien",
+    "group": "HẠ SỐT",
+    "name": "HAPACOL 650 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên | Sốt uống 1 viên 4 đến 6 giờ uống 1 lần"
+  },
+  {
+    "id": "ha_sot_hapacol_500_mg_10_vien",
+    "group": "HẠ SỐT",
+    "name": "HAPACOL 500 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "ha_sot_hapacol_325_mg_10_vien",
+    "group": "HẠ SỐT",
+    "name": "HAPACOL 325 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "ha_sot_hapacol_250_mg_6_goi",
+    "group": "HẠ SỐT",
+    "name": "HAPACOL 250 mg",
+    "quantity_default": "6 gói",
+    "usage_default": "sốt uống 1 gói 4 đến 6 giờ uống 1 lần"
+  },
+  {
+    "id": "ha_sot_hapacol_150_mg_10_goi",
+    "group": "HẠ SỐT",
+    "name": "HAPACOL 150 mg",
+    "quantity_default": "10 gói",
+    "usage_default": "sốt uống 1 gói 4 đến 6 giờ uống 1 lần"
+  },
+  {
+    "id": "giam_ho_hen_terpinbenzoat_100_mg_15_vien",
+    "group": "GIẢM HO ,HEN",
+    "name": "TERPINBENZOAT 100 mg",
+    "quantity_default": "15 viên",
+    "usage_default": "sáng uống 1 viên , trưa 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "giam_ho_hen_salbutamol_2_mg_15_vien",
+    "group": "GIẢM HO ,HEN",
+    "name": "SALBUTAMOL 2 mg",
+    "quantity_default": "15 viên",
+    "usage_default": "sáng uống 1 viên , trưa uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "giam_ho_hen_salbutamol_2_mg_10_vien",
+    "group": "GIẢM HO ,HEN",
+    "name": "SALBUTAMOL 2 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên , chiều uống 1 viên"
+  },
+  {
+    "id": "giam_ho_hen_salbutamol_2_mg_10_vien_2",
+    "group": "GIẢM HO ,HEN",
+    "name": "SALBUTAMOL 2 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 2/3 viên , chiều uống 2/3 viên"
+  },
+  {
+    "id": "giam_ho_hen_salbutamol_2_mg_5_vien",
+    "group": "GIẢM HO ,HEN",
+    "name": "SALBUTAMOL 2 mg",
+    "quantity_default": "5 viên",
+    "usage_default": "sáng uống 1/2 viên , chiều uống 1/2viên"
+  },
+  {
+    "id": "nho_tai_boi_mieng_dd_mepoly_1_lo",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Dd MEPOLY",
+    "quantity_default": "1 lọ",
+    "usage_default": "nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+  },
+  {
+    "id": "nho_tai_boi_mieng_dd_poemanew_1_lo",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Dd POEMAnew",
+    "quantity_default": "1 lọ",
+    "usage_default": ""
+  },
+  {
+    "id": "nho_tai_boi_mieng_dd_nemicollyre_1_lo",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Dd Nemicollyre",
+    "quantity_default": "1 lọ",
+    "usage_default": "nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+  },
+  {
+    "id": "nho_tai_boi_mieng_dd_ciprofloxa_cin_3pct_1_lo",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Dd CIPROFLOXA CIN 3%",
+    "quantity_default": "1 Lọ",
+    "usage_default": "nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+  },
+  {
+    "id": "nho_tai_boi_mieng_dd_fosmitic_1_lo",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Dd FOSMITIC",
+    "quantity_default": "1 lọ",
+    "usage_default": "nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+  },
+  {
+    "id": "nho_tai_boi_mieng_dd_candid_1_lo",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Dd CANDID",
+    "quantity_default": "1 lọ",
+    "usage_default": "nhỏ tai bệnh ngày 3 lần , mõi lần 3 giọt"
+  },
+  {
+    "id": "nho_tai_boi_mieng_gel_novoteeth_1yp",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Gel Novoteeth",
+    "quantity_default": "1yp",
+    "usage_default": "bôi vào vùng tổn thương ngày 3 lần"
+  },
+  {
+    "id": "nho_tai_boi_mieng_gel_srinron_1_typ",
+    "group": "NHỎ TAI, BÔI MIỆNG",
+    "name": "Gel SRINRON",
+    "quantity_default": "1 typ",
+    "usage_default": "bôi vào vùng bệnh ngày 3 lần"
+  },
+  {
+    "id": "khac_vipicetam_800mg_10_vien",
+    "group": "KHÁC",
+    "name": "Vipicetam 800mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên ,chiều uống 1 viên"
+  },
+  {
+    "id": "khac_mahead_500_mg_10_vien",
+    "group": "KHÁC",
+    "name": "MAHEAD 500 mg",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên ,chiều uống 1 viên"
+  },
+  {
+    "id": "khac_vtm_3_b_10_vien",
+    "group": "KHÁC",
+    "name": "VTM 3 B",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên ,chiều uống 1 viên"
+  },
+  {
+    "id": "khac_caldihasan_10_vien",
+    "group": "KHÁC",
+    "name": "Caldihasan",
+    "quantity_default": "10 viên",
+    "usage_default": "sáng uống 1 viên ,chiều uống 1 viên"
+  },
+  {
+    "id": "khac_hamett_nan",
+    "group": "KHÁC",
+    "name": "Hamett",
+    "quantity_default": "",
+    "usage_default": ""
+  },
+  {
+    "id": "khac_maibezym_nan",
+    "group": "KHÁC",
+    "name": "Maibezym",
+    "quantity_default": "",
+    "usage_default": ""
+  },
+  {
+    "id": "khac_mysobenal_50_mg_nan",
+    "group": "KHÁC",
+    "name": "MYSOBENAL 50 mg",
+    "quantity_default": "",
+    "usage_default": "sáng uống 1 viên , trưa 1 viên , chiều 1 viên"
+  }
+]
